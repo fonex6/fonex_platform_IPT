@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Fonex Portfolio</title>
+
+  <!-- Only Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <section class="header">
+    <div class="logo">
+      <h1 class="fnx-logo">FP</h1>
+      <h2 class="fnx-title">Fonex Platform</h2>
+    </div>
+
+    <input type="checkbox" id="menu-toggle" style="display: none;" />
+    <label for="menu-toggle" class="menu-icon" style="font-size:30px; color:white; cursor:pointer;">&#9776;</label>
+
+    <div class="nav">
+      <ul>
+        <li><a href="index.html"> Home</a></li>
+        <li><a href="about.html"> About</a></li>
+        <li><a href="contact.html" class="active"> Contact</a></li>
+        <li class="dropdown">
+        <a href="services.html" class="active">Services &#x25BC;</a>
+        <ul class="dropdown-menu">
+          <li><a href="services_pages/graphics.html">Graphics Design</a></li>
+          <li><a href="services_pages/video.html">Video Editing</a></li>
+          <li><a href="services_pages/webdev.html">Web Development</a></li>
+          <li><a href="services_pages/uiux.html">App UI Design</a></li>
+          <li><a href="services_pages/database.html">Database Systems</a></li>
+          <li><a href="services_pages/automation.html">Automation Scripts</a></li>
+          <li><a href="services_pages/cloud.html">Cloud Integration</a></li>
+          <li><a href="services_pages/animation.html">UI Animation</a></li>
+        </ul>
+      </li>
+      </ul>
+    </div>
+  </section>
+
+<h2 class="section-title text-center">Get In Touch</h2>
+
+<div class="icon-boxes">
+  <div class="icons">
+    <i class="fa-solid fa-phone-volume"></i>
+    <h4>Phone</h4>
+    <p>Call us directly to speak with our support team.  +255 123 456 789</p>
+  </div>
+  <div class="icons">
+    <i class="fa-solid fa-envelope"></i>
+    <h4>Email</h4>
+    <p>Send us an email and we'll get back to you. fonex@gmail.com</p>
+  </div>
+  <div class="icons">
+    <i class="fa-solid fa-location-dot"></i>
+    <h4>Location</h4>
+    <p>Visit our office at MBAGALA-DSM for in-person support.</p>
+  </div>
+</div>
+
+  <!-- Contact Section -->
+  <div class="contact-container">
+    <div class="contact-box">
+      <div class="contact-grid">
+
+        <!-- Form Section -->
+        <div class="contact-form">
+          <form>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-custom">Send Message</button>
+          </form>
+        </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+<div class="contact-container">
+    <div class="contact-box">
+      <div class="contact-grid">
+<div class="map-responsive">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31687.42745054263!2d39.241727371231505!3d-6.89916310839086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c35e96b15f4cb%3A0x31e94a3e9eef5a82!2sMbagala%2C%20Dar%20es%20Salaam!5e0!3m2!1sen!2stz!4v1754569452283!5m2!1sen!2stz" 
+    allowfullscreen 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+      </div>
+      <a href="index.html" class="btn btn-custom mt-4">Back to Home</a>
+    </div>
+  </div>  
+
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-section">
+      <h3><i class="fa-solid fa-address-card"></i> About Us</h3>
+          <p>We create modern, responsive, and user-friendly websites that combine creativity with cutting-edge technology.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-envelope"></i> fonex@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i> +255 123 456 789</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <a href="https://www.facebook.com"><i class="fab fa-facebook"></i> Facebook</a><br>
+      <a href="https://www.instagram.com"><i class="fab fa-instagram"></i> Instagram</a><br>
+      <a href="https://www.twitter.com"><i class="fab fa-twitter"></i> Twitter</a>
+    </div>
+  </footer>
+
+  <!-- Scroll Reveal Script -->
+  <script>
+    function revealOnScroll() {
+      const elements = document.querySelectorAll('.contact-box');
+      const windowHeight = window.innerHeight;
+
+      elements.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < windowHeight - 50) {
+          el.classList.add('show');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+
+</body>
+</html>

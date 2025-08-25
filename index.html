@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>fNX</title>
+
+  <!-- Font Awesome (CDN - internet needed for icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Your Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  
+
+ <!-- Header -->
+<section class="header">
+  <div class="logo">
+    <h1 class="fnx-logo">FP</h1>
+    <h2 class="fnx-title">Fonex Platform</h2>
+  </div>
+
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+  <div class="nav">
+    <ul>
+      <li><a href="index.html"> Home</a></li>
+      <li><a href="about.html"> About</a></li>
+      <li><a href="contact.html"> Contact</a></li>
+      
+      <!-- Dropdown -->
+      <li class="dropdown">
+        <a href="services.html" class="active">Services &#x25BC;</a>
+        <ul class="dropdown-menu">
+          <li><a href="services_pages/graphics.html">Graphics Design</a></li>
+          <li><a href="services_pages/video.html">Video Editing</a></li>
+          <li><a href="services_pages/webdev.html">Web Development</a></li>
+          <li><a href="services_pages/uiux.html">App UI Design</a></li>
+          <li><a href="services_pages/database.html">Database Systems</a></li>
+          <li><a href="services_pages/automation.html">Automation Scripts</a></li>
+          <li><a href="services_pages/cloud.html">Cloud Integration</a></li>
+          <li><a href="services_pages/animation.html">UI Animation</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+  <!-- Main content area with animation classes -->
+  <div class="main fade-in-on-scroll">
+    <div class="overlay">
+
+      <section class="heading zoom-in-on-scroll">
+        <h1 class="fade-down-on-scroll">
+          Welcome to Fonex Tech
+          <div class="plat fade-up-on-scroll">Platform</div>
+        </h1>
+        <p class="fade-left-on-scroll">Your journey into innovation starts here.</p>
+        <a href="register.php" class="zoom-in-up-on-scroll">Get Started</a>
+      </section>
+    </div>
+  </div>
+
+<!-- foooter -->
+  <footer class="footer">
+        <div class="footer-section">
+            <h3><i class="fa-solid fa-address-card"></i> About Us</h3>
+                <p>We create modern, responsive, and user-friendly websites that combine creativity with cutting-edge technology.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p><i class="fa-solid fa-envelope"></i> fonex@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i> +255 123 456 789</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <a href="https://www.facebook.com"><i class="fab fa-facebook"></i> Facebook</a><br>
+            <a href="https://www.instagram.com"><i class="fab fa-instagram"></i> Instagram</a><br>
+            <a href="https://www.twitter.com"><i class="fab fa-twitter"></i> Twitter</a>
+        </div>
+    </footer>
+
+  <!-- Scroll-trigger JavaScript for animations -->
+  <script>
+    /**
+     * Checks if an element is visible in the viewport.
+     * @param {HTMLElement} el 
+     * @returns {boolean}
+     */
+    function isInViewport(el) {
+      const rect = el.getBoundingClientRect();
+      return (
+        rect.top < window.innerHeight - 50 &&  // 50px offset before entering view
+        rect.bottom >= 0
+      );
+    }
+
+    /**
+     * Adds 'show' class to elements when they scroll into view to trigger CSS animations.
+     */
+    function revealOnScroll() {
+      const animatedElements = document.querySelectorAll(
+        '.fade-in-on-scroll, .zoom-in-on-scroll, .fade-down-on-scroll, .fade-left-on-scroll, .fade-up-on-scroll, .fade-right-on-scroll, .zoom-in-up-on-scroll, .flip-up-on-scroll'
+      );
+
+      animatedElements.forEach(el => {
+        if (isInViewport(el)) {
+          el.classList.add('show');
+        }
+      });
+    }
+
+    // Run on page load and on scroll
+    window.addEventListener('load', revealOnScroll);
+    window.addEventListener('scroll', revealOnScroll);
+  </script>
+</body>
+
+</html>
+
